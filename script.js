@@ -258,7 +258,7 @@ const teamModalImage = document.getElementById("teamModalImage");
 const teamModalTitle = document.getElementById("teamModalTitle");
 const teamModalMembers = document.getElementById("teamModalMembers");
 
-// NUEVO: elemento para mostrar la propuesta del equipo
+// Elemento para mostrar la propuesta del equipo
 const teamModalProject = document.getElementById("teamModalProject");
 
 const closeTeamModalButton = document.getElementById("closeTeamModal");
@@ -290,7 +290,7 @@ function openTeamModal(card) {
     const teamName = card.dataset.team || "Equipo";
     const teamImage = card.dataset.image || "";
     const members = card.dataset.members || "";
-    const project = card.dataset.project || "Propuesta pendiente de confirmar.";
+    const project = card.dataset.project?.trim() || "";
 
     // Mostrar nombre del equipo
     teamModalTitle.textContent = teamName;
@@ -316,10 +316,28 @@ function openTeamModal(card) {
 
     });
 
-    // NUEVO: mostrar propuesta del equipo
+    // Mostrar propuesta únicamente cuando exista información
     if (teamModalProject) {
 
-        teamModalProject.textContent = project;
+        const projectContainer = teamModalProject.closest(".team-modal-project");
+
+        if (project) {
+
+            teamModalProject.textContent = project;
+
+            if (projectContainer) {
+                projectContainer.style.display = "block";
+            }
+
+        } else {
+
+            teamModalProject.textContent = "";
+
+            if (projectContainer) {
+                projectContainer.style.display = "none";
+            }
+
+        }
 
     }
 
