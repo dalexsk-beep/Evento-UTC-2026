@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utc Celebration</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER Y NAVEGACIÓN -->
+<header class="header">
+    <nav class="navbar">
+
+        <a href="#home" class="brand" data-section="home">
+            <span class="brand-symbol">UTC</span>
+
+            <span class="brand-text">
+                <strong>Utc Celebration</strong>
+                <small>MAGIA · UNIÓN · NAVIDAD</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Abrir menú"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home" data-section="home" class="selected">Inicio</a>
+            <a href="#fashion" data-section="fashion">Fashion Show</a>
+            <a href="#pastorela" data-section="pastorela">Pastorela</a>
+            <a href="#kermes" data-section="kermes">Kermés</a>
+            <a href="#baile" data-section="baile">Baile</a>
+            <a href="#pinatas" data-section="pinatas">Piñatas</a>
+            <a href="#posada" data-section="posada">Posada</a>
+        </div>
+
+    </nav>
+</header>
+
+<main>
+
+<!-- =====================================
+     INICIO
+===================================== -->
+<section id="home" class="page-section active">
+
+    <!-- CARRUSEL -->
+    <div class="hero">
+
+        <div class="hero-slide active">
+            <img src="img/fashion/fashion-1.jpg" alt="Fashion Trends">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <span class="eyebrow">Utc Celebration</span>
+                <h1>Fashion Show</h1>
+                <p>Creatividad, estilo y expresión en una celebración llena de talento.</p>
+                <button class="primary-button" data-section="fashion">Descubrir actividad</button>
+            </div>
+        </div>
+
+        <div class="hero-slide">
+            <img src="img/pastorela/pastorela-1.jpg" alt="Pastorela navideña">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <span class="eyebrow">Tradición navideña</span>
+                <h1>Pastorela</h1>
+                <p>Una representación llena de tradición, creatividad y espíritu navideño.</p>
+                <button class="primary-button" data-section="pastorela">Descubrir actividad</button>
+            </div>
+        </div>
+
+        <div class="hero-slide">
+            <img src="img/kermes/kermes-1.jpg" alt="Kermés">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <span class="eyebrow">Diversión y convivencia</span>
+                <h1>Kermés</h1>
+                <p>Disfruta de juegos, postres y actividades para compartir.</p>
+                <button class="primary-button" data-section="kermes">Descubrir actividad</button>
+            </div>
+        </div>
+
+        <div class="hero-slide">
+            <img src="img/baile/baile-1.jpg" alt="Concurso de baile">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <span class="eyebrow">Ritmo y talento</span>
+                <h1>Concurso de Baile</h1>
+                <p>Demuestra tu talento y disfruta de la música en esta celebración.</p>
+                <button class="primary-button" data-section="baile">Descubrir actividad</button>
+            </div>
+        </div>
+
+        <div class="hero-slide">
+            <img src="img/pinatas/pinatas-1.jpg" alt="Concurso de piñatas">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <span class="eyebrow">Creatividad navideña</span>
+                <h1>Concurso de Piñatas</h1>
+                <p>Originalidad, imaginación y trabajo en equipo.</p>
+                <button class="primary-button" data-section="pinatas">Descubrir actividad</button>
+            </div>
+        </div>
+
+        <div class="hero-slide">
+            <img src="img/posada/posada-1.jpg" alt="Posada navideña">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <span class="eyebrow">Celebración especial</span>
+                <h1>Posada Navideña</h1>
+                <p>Celebremos juntos una temporada llena de alegría y unión.</p>
+                <button class="primary-button" data-section="posada">Descubrir actividad</button>
+            </div>
+        </div>
+
+        <button class="slider-arrow prev" id="prevSlide" aria-label="Imagen anterior">❮</button>
+        <button class="slider-arrow next" id="nextSlide" aria-label="Imagen siguiente">❯</button>
+
+        <div class="slider-dots">
+            <button class="dot active" aria-label="Ir a Fashion Show"></button>
+            <button class="dot" aria-label="Ir a Pastorela"></button>
+            <button class="dot" aria-label="Ir a Kermés"></button>
+            <button class="dot" aria-label="Ir a Baile"></button>
+            <button class="dot" aria-label="Ir a Piñatas"></button>
+            <button class="dot" aria-label="Ir a Posada"></button>
+        </div>
+
+    </div>
+
+    <!-- INTRODUCCIÓN -->
+    <section class="intro-section">
+        <span class="section-label">Bienvenidos</span>
+        <h2>Una celebración para compartir</h2>
+
+        <p>
+            Utc Celebration reúne distintas actividades para celebrar
+            la temporada navideña. Descubre las propuestas, participa en las
+            actividades y disfruta de los momentos que hacen especial esta época.
+        </p>
+    </section>
+
+    <!-- TARJETAS DE ACTIVIDADES -->
+    <section class="activities-section">
+
+        <div class="section-heading">
+            <span class="section-label">Conoce nuestras actividades</span>
+            <h2>Vive la experiencia</h2>
+            <p>Explora cada actividad y conoce todos sus detalles.</p>
+        </div>
+
+        <div class="activity-cards">
+
+            <article class="activity-card">
+                <img src="img/fashion/fashion-1.jpg" alt="Fashion Trends">
+                <div class="card-content">
+                    <span>Estilo y creatividad</span>
+                    <h3>Fashion Show</h3>
+                    <button class="text-button" data-section="fashion">Conocer más →</button>
+                </div>
+            </article>
+
+            <article class="activity-card">
+                <img src="img/pastorela/pastorela-1.jpg" alt="Pastorela">
+                <div class="card-content">
+                    <span>Tradición</span>
+                    <h3>Pastorela</h3>
+                    <button class="text-button" data-section="pastorela">Conocer más →</button>
+                </div>
+            </article>
+
+            <article class="activity-card">
+                <img src="img/kermes/kermes-1.jpg" alt="Kermés">
+                <div class="card-content">
+                    <span>Convivencia</span>
+                    <h3>Kermés</h3>
+                    <button class="text-button" data-section="kermes">Conocer más →</button>
+                </div>
+            </article>
+
+            <article class="activity-card">
+                <img src="img/baile/baile-1.jpg" alt="Concurso de baile">
+                <div class="card-content">
+                    <span>Música y talento</span>
+                    <h3>Concurso de Baile</h3>
+                    <button class="text-button" data-section="baile">Conocer más →</button>
+                </div>
+            </article>
+
+            <article class="activity-card">
+                <img src="img/pinatas/pinatas-1.jpg" alt="Concurso de piñatas">
+                <div class="card-content">
+                    <span>Creatividad</span>
+                    <h3>Concurso de Piñatas</h3>
+                    <button class="text-button" data-section="pinatas">Conocer más →</button>
+                </div>
+            </article>
+
+            <article class="activity-card">
+                <img src="img/posada/posada-1.jpg" alt="Posada navideña">
+                <div class="card-content">
+                    <span>Celebración</span>
+                    <h3>Posada Navideña</h3>
+                    <button class="text-button" data-section="posada">Conocer más →</button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- AGENDA -->
+    <section class="agenda-section">
+
+        <div class="section-heading">
+            <span class="section-label">Fechas importantes</span>
+            <h2>Agenda de actividades</h2>
+            <p>Consulta las fechas y horarios programados.</p>
+        </div>
+
+        <div class="agenda-list">
+
+            <article class="agenda-item">
+                <span class="agenda-date">14 DIC</span>
+                <div>
+                    <h3>Pastorela</h3>
+                    <p>8:00 a 11:00 a. m.</p>
+                </div>
+                <button data-section="pastorela">Ver detalles →</button>
+            </article>
+
+            <article class="agenda-item">
+                <span class="agenda-date">16 DIC</span>
+                <div>
+                    <h3>Posada Navideña</h3>
+                    <p>8:00 a. m.</p>
+                </div>
+                <button data-section="posada">Ver detalles →</button>
+            </article>
+
+            <article class="agenda-item">
+                <span class="agenda-date">17 DIC</span>
+                <div>
+                    <h3>Concurso de Piñatas</h3>
+                    <p>7:15 a. m.</p>
+                </div>
+                <button data-section="pinatas">Ver detalles →</button>
+            </article>
+
+            <article class="agenda-item">
+                <span class="agenda-date">17 DIC</span>
+                <div>
+                    <h3>Kermés</h3>
+                    <p>8:00 a 11:00 a. m.</p>
+                </div>
+                <button data-section="kermes">Ver detalles →</button>
+            </article>
+
+            <article class="agenda-item">
+                <span class="agenda-date">17 DIC</span>
+                <div>
+                    <h3>Concurso de Baile</h3>
+                    <p>Eliminatoria 9:00 a 10:00 a. m. · Final 10:30 a. m.</p>
+                </div>
+                <button data-section="baile">Ver detalles →</button>
+            </article>
+
+            <article class="agenda-item">
+                <span class="agenda-date">POR DEFINIR</span>
+                <div>
+                    <h3>Fashion Show</h3>
+                    <p>Fecha y horario por definir.</p>
+                </div>
+                <button data-section="fashion">Ver detalles →</button>
+            </article>
+
+        </div>
+    </section>
+
+</section>
+
+
+<!-- =====================================
+     FASHION TRENDS
+===================================== -->
+<section id="fashion" class="page-section fashion-section">
+
+    <div class="section-banner">
+        <img src="img/fashion/portada-fashion.jpg" alt="Fashion Trends">
+        <div class="banner-overlay"></div>
+
+        <div class="banner-content">
+            <img class="event-logo" src="img/logos/logo-fashion.jpg" alt="Logo Fashion Trends">
+            <span class="eyebrow">Estilo · Creatividad · Expresión</span>
+            <h1>Fashion Show</h1>
+            <p>Una pasarela para mostrar talento, personalidad y creatividad.</p>
+        </div>
+    </div>
+
+    <div class="event-page-content">
+
+        <div class="event-intro">
+            <span class="section-label">Sobre la actividad</span>
+            <h2>La moda como expresión</h2>
+            <p>
+                Fashion Trends es un espacio para expresar creatividad,
+                estilo y personalidad a través de la moda.
+                Una oportunidad para mostrar propuestas originales.
+            </p>
+        </div>
+
+        <!-- PÓSTER E INFORMACIÓN -->
+        <div class="poster-information">
+
+            <div class="poster-container">
+                <img src="img/convocatorias/fashion.jpg" alt="Convocatoria de Fashion Trends">
+            </div>
+
+            <div class="information-panel">
+                <h3>Información del evento</h3>
+                <p><strong>Fecha:</strong> 15 DIC</p>
+                <p><strong>Horario:</strong> 10:00 a. m.</p>
+                <p><strong>Lugar:</strong> Por definir.</p>
+
+                <h3>Sobre la pasarela</h3>
+                <p>
+                    Conoce las propuestas creativas de los equipos participantes
+                    y sus conceptos de moda navideña.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- EQUIPOS PARTICIPANTES -->
+        <section class="teams-section">
+
+            <div class="section-heading">
+                <span class="section-label">Participantes</span>
+                <h2>Conoce a los equipos</h2>
+                <p>
+                    Selecciona una tarjeta para conocer a sus integrantes
+                    y descubrir su propuesta para la pasarela.
+                </p>
+            </div>
+
+            <div class="teams-grid">
+
+                <!-- EQUIPO 1 -->
+                <article class="team-card">
+                    <button
+                        class="team-card-button"
+                        type="button"
+                        data-team="Equipo 1"
+                        data-image="img/fashion/equipo-1.jpg"
+                        data-members="Liliana Chávez Morales|Emiliano Chávez Balderas|Francisco Loa Serratos"
+                        data-project="Dark Christmas: una propuesta temática de colores oscuros con una dinámica navideña y un cascabel desgastado como elemento distintivo."
+                        aria-label="Ver información del Equipo 1">
+
+                        <div class="team-image">
+                            <img src="img/fashion/equipo-1.jpg" alt="Fotografía grupal del Equipo 1">
+                        </div>
+
+                        <div class="team-card-content">
+                            <span>Fashion Show</span>
+                            <h3>Equipo 1</h3>
+                            <span class="team-card-hint">Ver propuesta e integrantes →</span>
+                        </div>
+
+                    </button>
+                </article>
+
+
+                <!-- EQUIPO 3 -->
+                <article class="team-card">
+                    <button
+                        class="team-card-button"
+                        type="button"
+                        data-team="Equipo 3"
+                        data-image="img/fashion/equipo-3.jpg"
+                        data-members="Dana Paola Martínez Morales|Emiliano Gómez Jiménez|Ricardo Morales Gómez|Arturo Benjamín Vázquez Contreras"
+                        data-project="Propuesta pendiente de confirmar."
+                        aria-label="Ver información del Equipo 3">
+
+                        <div class="team-image">
+                            <img src="img/fashion/equipo-3.jpg" alt="Fotografía grupal del Equipo 3">
+                        </div>
+
+                        <div class="team-card-content">
+                            <span>Fashion Show</span>
+                            <h3>Equipo 3</h3>
+                            <span class="team-card-hint">Ver propuesta e integrantes →</span>
+                        </div>
+
+                    </button>
+                </article>
+
+
+                <!-- EQUIPO 4 -->
+                <article class="team-card">
+                    <button
+                        class="team-card-button"
+                        type="button"
+                        data-team="Equipo 4"
+                        data-image="img/fashion/equipo-4.jpg"
+                        data-members="Valeria Michelle Flores González|Alexa Fernanda Baeza Ostos|Martín Valencia Asensio|Miguel Ángel Carrillo Ortiz|Gael Martínez Guerrero|Vanessa Martínez Ríos"
+                        data-project="Presentarán tres propuestas de vestuario: un outfit formal, uno extravagante y uno casual de invierno."
+                        aria-label="Ver información del Equipo 4">
+
+                        <div class="team-image">
+                            <img src="img/fashion/equipo-4.jpg" alt="Fotografía grupal del Equipo 4">
+                        </div>
+
+                        <div class="team-card-content">
+                            <span>Fashion Show</span>
+                            <h3>Equipo 4</h3>
+                            <span class="team-card-hint">Ver propuesta e integrantes →</span>
+                        </div>
+
+                    </button>
+                </article>
+
+
+                <!-- EQUIPO 5 -->
+                <article class="team-card">
+                    <button
+                        class="team-card-button"
+                        type="button"
+                        data-team="Equipo 5"
+                        data-image="img/fashion/equipo-5.jpg"
+                        data-members="Fátima Alquicira Pérez|Carlos Alberto Orozco Vega|José Daniel Vázquez Meléndez"
+                        data-project="Propuesta navideña con un vestido rojo elaborado con periódico y diamantina, una corona de reno, un outfit formal navideño y una alternativa de vestimenta urbana."
+                        aria-label="Ver información del Equipo 5">
+
+                        <div class="team-image">
+                            <img src="img/fashion/equipo-5.jpg" alt="Fotografía grupal del Equipo 5">
+                        </div>
+
+                        <div class="team-card-content">
+                            <span>Fashion Show</span>
+                            <h3>Equipo 5</h3>
+                            <span class="team-card-hint">Ver propuesta e integrantes →</span>
+                        </div>
+
+                    </button>
+                </article>
+
+
+                <!-- EQUIPO 6 -->
+                <article class="team-card">
+                    <button
+                        class="team-card-button"
+                        type="button"
+                        data-team="Equipo 6"
+                        data-image="img/fashion/equipo-6.jpg"
+                        data-members="Bruno Martínez Heredia|Miguel Villanueva Ramírez|Donnovan Muñoz Retana"
+                        data-project="Propuesta de estética gótica moderna, con predominio de colores negros y grises."
+                        aria-label="Ver información del Equipo 6">
+
+                        <div class="team-image">
+                            <img src="img/fashion/equipo-6.jpg" alt="Fotografía grupal del Equipo 6">
+                        </div>
+
+                        <div class="team-card-content">
+                            <span>Fashion Show</span>
+                            <h3>Equipo 6</h3>
+                            <span class="team-card-hint">Ver propuesta e integrantes →</span>
+                        </div>
+
+                    </button>
+                </article>
+
+
+                <!-- EQUIPO 7 -->
+                <article class="team-card">
+                    <button
+                        class="team-card-button"
+                        type="button"
+                        data-team="Equipo 7"
+                        data-image="img/fashion/equipo-7.jpg"
+                        data-members="Christopher David Neza Morales|Jennifer Vanessa García González|Moises Damian Hassan Bárcenas|María Gaillarth Martínez Zavaleta"
+                        data-project="Propuesta pendiente de confirmar."
+                        aria-label="Ver información del Equipo 7">
+
+                        <div class="team-image">
+                            <img src="img/fashion/equipo-7.jpg" alt="Fotografía grupal del Equipo 7">
+                        </div>
+
+                        <div class="team-card-content">
+                            <span>Fashion Show</span>
+                            <h3>Equipo 7</h3>
+                            <span class="team-card-hint">Ver propuesta e integrantes →</span>
+                        </div>
+
+                    </button>
+                </article>
+
+
+                <!-- EQUIPO 8 -->
+                <article class="team-card">
+                    <button
+                        class="team-card-button"
+                        type="button"
+                        data-team="Equipo 8"
+                        data-image="img/fashion/equipo-8.jpg"
+                        data-members="Laura Itzel González Pintor|Desiree Casimiro Meneses"
+                        data-project="Presentarán tres categorías: Haute, representada por un elfo; Prêt-à-porter, con una propuesta navideña alternativa; y Best Look, con vestimenta navideña profesional."
+                        aria-label="Ver información del Equipo 8">
+
+                        <div class="team-image">
+                            <img src="img/fashion/equipo-8.jpg" alt="Fotografía grupal del Equipo 8">
+                        </div>
+
+                        <div class="team-card-content">
+                            <span>Fashion Show</span>
+                            <h3>Equipo 8</h3>
+                            <span class="team-card-hint">Ver propuesta e integrantes →</span>
+                        </div>
+
+                    </button>
+                </article>
+
+
+                <!-- EQUIPO 9 -->
+                <article class="team-card">
+                    <button
+                        class="team-card-button"
+                        type="button"
+                        data-team="Equipo 9"
+                        data-image="img/fashion/equipo-9.jpg"
+                        data-members="Carlos Romario Martínez Solís|Bruno Palacios Granados|Sandra Martínez Salazar|Zoser Canales Gómez|Rocío Joseline Martínez Velázquez"
+                        data-project="Propuesta pendiente de confirmar."
+                        aria-label="Ver información del Equipo 9">
+
+                        <div class="team-image">
+                            <img src="img/fashion/equipo-9.jpg" alt="Fotografía grupal del Equipo 9">
+                        </div>
+
+                        <div class="team-card-content">
+                            <span>Fashion Show</span>
+                            <h3>Equipo 9</h3>
+                            <span class="team-card-hint">Ver propuesta e integrantes →</span>
+                        </div>
+
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- GALERÍA GENERAL -->
+        <div class="gallery-section">
+            <div class="section-heading">
+                <span class="section-label">Galería</span>
+                <h2>Fashion Show</h2>
+            </div>
+
+            <div class="gallery">
+                <img src="img/fashion/fashion-2.jpg" alt="Fashion Trends fotografía 2">
+                <img src="img/fashion/fashion-3.jpg" alt="Fashion Trends fotografía 3">
+                <img src="img/fashion/fashion-4.jpg" alt="Fashion Trends fotografía 4">
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =====================================
+     VENTANA EMERGENTE DE LOS EQUIPOS
+===================================== -->
+<div
+    class="team-modal"
+    id="teamModal"
+    aria-hidden="true">
+
+    <div
+        class="team-modal-backdrop"
+        data-close-modal>
+    </div>
+
+    <div
+        class="team-modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="teamModalTitle">
+
+        <button
+            class="team-modal-close"
+            id="closeTeamModal"
+            type="button"
+            aria-label="Cerrar ventana">
+            &times;
+        </button>
+
+        <!-- Fotografía grupal -->
+        <div class="team-modal-image">
+            <img
+                id="teamModalImage"
+                src=""
+                alt="Fotografía del equipo seleccionado">
+        </div>
+
+        <!-- Información del equipo -->
+        <div class="team-modal-info">
+
+            <span class="team-modal-label">Fashion Show</span>
+
+            <h2 id="teamModalTitle">Equipo</h2>
+
+            <h3>Integrantes</h3>
+
+            <ul id="teamModalMembers"></ul>
+
+            <!-- PROPUESTA DEL EQUIPO -->
+            <div class="team-modal-project">
+                <h3>Propuesta del equipo</h3>
+                <p id="teamModalProject"></p>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+
+<!-- =====================================
+     PASTORELA
+===================================== -->
+<section id="pastorela" class="page-section">
+
+    <div class="section-banner">
+        <img src="img/pastorela/pastorela-1.jpg" alt="Pastorela">
+        <div class="banner-overlay"></div>
+
+        <div class="banner-content">
+            <img class="event-logo" src="img/logos/logo-pastorela.jpg" alt="Logo Pastorela">
+            <span class="eyebrow">Tradición navideña</span>
+            <h1>Pastorela</h1>
+            <p>Una representación para celebrar las tradiciones de la temporada.</p>
+        </div>
+    </div>
+
+    <div class="event-page-content">
+
+        <div class="event-intro">
+            <span class="section-label">Sobre la actividad</span>
+            <h2>El espíritu de la Navidad</h2>
+            <p>
+                Disfruta de una representación llena de creatividad,
+                participación y tradición navideña.
+            </p>
+        </div>
+
+        <div class="poster-information">
+
+            <div class="poster-container">
+                <img src="img/convocatorias/pastorela.jpg" alt="Convocatoria de Pastorela">
+            </div>
+
+            <div class="information-panel">
+                <h3>Información del evento</h3>
+                <p><strong>Fecha:</strong> 14 de diciembre.</p>
+                <p><strong>Horario:</strong> 8:00 a 11:00 a. m.</p>
+                <p><strong>Lugar:</strong> Por definir.</p>
+
+                <h3>Participantes</h3>
+                <p>Información de participantes por definir.</p>
+            </div>
+
+        </div>
+
+        <div class="gallery-section">
+            <div class="section-heading">
+                <span class="section-label">Galería</span>
+                <h2>Pastorela</h2>
+            </div>
+
+            <div class="gallery">
+                <img src="img/pastorela/pastorela-2.jpg" alt="Pastorela fotografía 2">
+                <img src="img/pastorela/pastorela-3.jpg" alt="Pastorela fotografía 3">
+                <img src="img/pastorela/pastorela-4.jpg" alt="Pastorela fotografía 4">
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =====================================
+     KERMÉS
+===================================== -->
+<section id="kermes" class="page-section">
+
+    <div class="section-banner">
+        <img src="img/kermes/kermes-1.jpg" alt="Kermés">
+        <div class="banner-overlay"></div>
+
+        <div class="banner-content">
+            <img class="event-logo" src="img/logos/logo-kermes.jpg" alt="Logo Kermés">
+            <span class="eyebrow">Diversión y convivencia</span>
+            <h1>Kermés</h1>
+            <p>Un espacio para convivir, disfrutar y compartir.</p>
+        </div>
+    </div>
+
+    <div class="event-page-content">
+
+        <div class="event-intro">
+            <span class="section-label">Sobre la actividad</span>
+            <h2>¡Ven a disfrutar!</h2>
+            <p>
+                La Kermés reúne diferentes actividades para disfrutar
+                de una mañana de convivencia y diversión.
+            </p>
+        </div>
+
+        <div class="poster-information">
+
+            <div class="poster-container">
+                <img src="img/convocatorias/kermes.jpg" alt="Convocatoria de Kermés">
+            </div>
+
+            <div class="information-panel">
+                <h3>Información del evento</h3>
+                <p><strong>Fecha:</strong> 17 de diciembre.</p>
+                <p><strong>Horario:</strong> 8:00 a 11:00 a. m.</p>
+                <p><strong>Lugar:</strong> Pasillos del tercer piso.</p>
+
+                <h3>Actividades</h3>
+                <ul>
+                    <li>Juegos.</li>
+                    <li>Venta de postres.</li>
+                    <li>Registro Civil.</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="gallery-section">
+            <div class="section-heading">
+                <span class="section-label">Galería</span>
+                <h2>Kermés</h2>
+            </div>
+
+            <div class="gallery">
+                <img src="img/kermes/kermes-2.jpg" alt="Kermés fotografía 2">
+                <img src="img/kermes/kermes-3.jpg" alt="Kermés fotografía 3">
+                <img src="img/kermes/kermes-4.jpg" alt="Kermés fotografía 4">
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =====================================
+     CONCURSO DE BAILE
+===================================== -->
+<section id="baile" class="page-section">
+
+    <div class="section-banner">
+        <img src="img/baile/baile-1.jpg" alt="Concurso de baile">
+        <div class="banner-overlay"></div>
+
+        <div class="banner-content">
+            <img class="event-logo" src="img/logos/logo-baile.jpg" alt="Logo Concurso de Baile">
+            <span class="eyebrow">Ritmo · Música · Talento</span>
+            <h1>Concurso de Baile</h1>
+            <p>El escenario está listo para demostrar tu talento.</p>
+        </div>
+    </div>
+
+    <div class="event-page-content">
+
+        <div class="event-intro">
+            <span class="section-label">Sobre la actividad</span>
+            <h2>¡Que comience el baile!</h2>
+            <p>
+                Participa y demuestra tus habilidades en la pista
+                con diferentes géneros musicales.
+            </p>
+        </div>
+
+        <div class="poster-information">
+
+            <div class="poster-container">
+                <img src="img/convocatorias/baile.jpg" alt="Convocatoria de Concurso de Baile">
+            </div>
+
+            <div class="information-panel">
+
+                <h3>Géneros musicales</h3>
+
+                <div class="genre-tags">
+                    <span>Salsa</span>
+                    <span>Norteño</span>
+                    <span>Cumbia</span>
+                    <span>Electrónica</span>
+                </div>
+
+                <h3>Modalidad de parejas</h3>
+                <ul>
+                    <li>Participación en parejas hombre y mujer.</li>
+                    <li>Máximo 50 parejas.</li>
+                    <li>Inscripción: $40 pesos por pareja.</li>
+                </ul>
+
+                <h3>Modalidad intermedia</h3>
+                <ul>
+                    <li>Participación individual.</li>
+                    <li>En pareja.</li>
+                    <li>Máximo 3 integrantes.</li>
+                </ul>
+
+                <h3>Fecha y lugar</h3>
+                <p><strong>Fecha:</strong> 17 de diciembre.</p>
+                <p><strong>Lugar:</strong> Aula Magna.</p>
+                <p><strong>Eliminatoria:</strong> 9:00 a 10:00 a. m.</p>
+                <p><strong>Gran final:</strong> 10:30 a. m.</p>
+
+                <h3>Inscripciones</h3>
+                <p><strong>Fechas:</strong> 1 y 2 de diciembre.</p>
+                <p><strong>Horario:</strong> 10:00 a 11:00 a. m.</p>
+                <p><strong>Lugar:</strong> Por definir.</p>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-section">
+            <div class="section-heading">
+                <span class="section-label">Galería</span>
+                <h2>Concurso de Baile</h2>
+            </div>
+
+            <div class="gallery">
+                <img src="img/baile/baile-2.jpg" alt="Baile fotografía 2">
+                <img src="img/baile/baile-3.jpg" alt="Baile fotografía 3">
+                <img src="img/baile/baile-4.jpg" alt="Baile fotografía 4">
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =====================================
+     CONCURSO DE PIÑATAS
+===================================== -->
+<section id="pinatas" class="page-section">
+
+    <div class="section-banner">
+        <img src="img/pinatas/pinatas-1.jpg" alt="Concurso de piñatas">
+        <div class="banner-overlay"></div>
+
+        <div class="banner-content">
+            <img class="event-logo" src="img/logos/logo-pinatas.jpg" alt="Logo Piñatas">
+            <span class="eyebrow">Creatividad y tradición</span>
+            <h1>Concurso de Piñatas</h1>
+            <p>La imaginación y el trabajo en equipo se hacen presentes.</p>
+        </div>
+    </div>
+
+    <div class="event-page-content">
+
+        <div class="event-intro">
+            <span class="section-label">Sobre la actividad</span>
+            <h2>Creatividad navideña</h2>
+            <p>
+                Participa con una propuesta original y demuestra
+                tu creatividad a través de una piñata elaborada a mano.
+            </p>
+        </div>
+
+        <div class="poster-information">
+
+            <div class="poster-container">
+                <img src="img/convocatorias/pinatas.jpg" alt="Convocatoria de Concurso de Piñatas">
+            </div>
+
+            <div class="information-panel">
+
+                <h3>Información del evento</h3>
+                <p><strong>Fecha:</strong> 17 de diciembre.</p>
+                <p><strong>Horario:</strong> 7:15 a. m.</p>
+                <p><strong>Lugar:</strong> Aula Magna.</p>
+
+                <h3>Requisitos</h3>
+                <ul>
+                    <li>Participación por salón.</li>
+                    <li>La piñata debe ser original.</li>
+                    <li>Debe estar elaborada a mano.</li>
+                    <li>Utilizar materiales reciclables.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-section">
+            <div class="section-heading">
+                <span class="section-label">Galería</span>
+                <h2>Concurso de Piñatas</h2>
+            </div>
+
+            <div class="gallery">
+                <img src="img/pinatas/pinatas-2.jpg" alt="Piñatas fotografía 2">
+                <img src="img/pinatas/pinatas-3.jpg" alt="Piñatas fotografía 3">
+                <img src="img/pinatas/pinatas-4.jpg" alt="Piñatas fotografía 4">
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =====================================
+     POSADA NAVIDEÑA
+===================================== -->
+<section id="posada" class="page-section">
+
+    <div class="section-banner">
+        <img src="img/posada/posada-1.jpg" alt="Posada navideña">
+        <div class="banner-overlay"></div>
+
+        <div class="banner-content">
+            <img class="event-logo" src="img/logos/logo-posada.jpg" alt="Logo Posada">
+            <span class="eyebrow">Un momento para compartir</span>
+            <h1>Posada Navideña</h1>
+            <p>Celebremos juntos la alegría y la unión de la Navidad.</p>
+        </div>
+    </div>
+
+    <div class="event-page-content">
+
+        <div class="event-intro">
+            <span class="section-label">Sobre la actividad</span>
+            <h2>La magia de celebrar juntos</h2>
+            <p>
+                Un espacio para compartir, convivir y disfrutar
+                de una celebración especial de temporada.
+            </p>
+        </div>
+
+        <div class="poster-information">
+
+            <div class="poster-container">
+                <img src="img/convocatorias/posada.jpg" alt="Convocatoria de Posada Navideña">
+            </div>
+
+            <div class="information-panel">
+                <h3>Información del evento</h3>
+                <p><strong>Fecha:</strong> 16 de diciembre.</p>
+                <p><strong>Horario:</strong> 8:00 a. m.</p>
+                <p><strong>Lugar:</strong> Aula Magna.</p>
+            </div>
+
+        </div>
+
+        <div class="gallery-section">
+            <div class="section-heading">
+                <span class="section-label">Galería</span>
+                <h2>Posada Navideña</h2>
+            </div>
+
+            <div class="gallery">
+                <img src="img/posada/posada-2.jpg" alt="Posada fotografía 2">
+                <img src="img/posada/posada-3.jpg" alt="Posada fotografía 3">
+                <img src="img/posada/posada-4.jpg" alt="Posada fotografía 4">
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-brand">
+        <span class="brand-symbol">UTC</span>
+
+        <div>
+            <strong>Utc Celebration</strong>
+            <p>Una temporada para compartir y celebrar.</p>
+        </div>
+    </div>
+
+    <div class="footer-copy">
+        <p>©️ 2026 Utc Celebration · Universidad Tres Culturas</p>
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
