@@ -61,11 +61,11 @@ button {
     max-width: 1400px;
     min-height: 82px;
     margin: auto;
-    padding: 12px 5%;
+    padding: 12px 4%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 25px;
+    gap: 20px;
 }
 
 .brand {
@@ -108,13 +108,13 @@ button {
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 13px;
 }
 
 .nav-links a {
     text-decoration: none;
     color: var(--dark);
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 600;
     transition: color 0.3s;
     position: relative;
@@ -741,6 +741,34 @@ button {
 }
 
 /* =====================================
+   VIDEO INCRUSTADO
+===================================== */
+
+.video-section {
+    margin-top: 95px;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--dark);
+    box-shadow: 0 10px 30px rgba(107, 53, 74, 0.16);
+}
+
+.video-container iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* =====================================
    FOOTER
 ===================================== */
 
@@ -782,7 +810,7 @@ button {
    TABLET
 ===================================== */
 
-@media (max-width: 1050px) {
+@media (max-width: 1120px) {
 
     .navbar {
         padding-left: 3%;
@@ -790,7 +818,7 @@ button {
     }
 
     .nav-links {
-        gap: 12px;
+        gap: 9px;
     }
 
     .nav-links a {
@@ -812,10 +840,10 @@ button {
 }
 
 /* =====================================
-   CELULAR
+   CELULAR Y PANTALLAS MEDIANAS
 ===================================== */
 
-@media (max-width: 760px) {
+@media (max-width: 920px) {
 
     .navbar {
         min-height: 72px;
@@ -863,6 +891,10 @@ button {
     .nav-links a.selected::after {
         display: none;
     }
+
+}
+
+@media (max-width: 760px) {
 
     .hero {
         height: 65svh;
@@ -985,6 +1017,10 @@ button {
 
     .gallery img {
         height: 260px;
+    }
+
+    .video-section {
+        margin-top: 65px;
     }
 
     /* EQUIPOS EN CELULAR */
@@ -1352,31 +1388,4 @@ body.modal-open {
         padding: 15px;
     }
 
-}
-/* =====================================
-   VIDEO INCRUSTADO
-===================================== */
-
-.video-section {
-    margin-top: 75px;
-}
-
-.video-container {
-    position: relative;
-    width: 100%;
-    max-width: 900px;
-    margin: auto;
-    aspect-ratio: 16 / 9;
-    border-radius: 12px;
-    overflow: hidden;
-    background: var(--dark);
-    box-shadow: 0 10px 30px rgba(107, 53, 74, 0.16);
-}
-
-.video-container iframe {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    border: none;
 }
