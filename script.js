@@ -468,13 +468,13 @@ window.addEventListener("hashchange", () => {
 
 });
 
+
 // =====================================
 // BOTÓN VER DISEÑOS - FASHION TRENDS
 // =====================================
 
 const designButtons = document.querySelectorAll(".team-designs-button");
 const fashionGallery = document.getElementById("pasarela-bocetos");
-const pageHeader = document.querySelector(".header");
 
 designButtons.forEach(button => {
 
@@ -487,19 +487,9 @@ designButtons.forEach(button => {
             return;
         }
 
-        const headerHeight = pageHeader
-            ? pageHeader.getBoundingClientRect().height
-            : 0;
-
-        const galleryPosition =
-            fashionGallery.getBoundingClientRect().top +
-            window.scrollY -
-            headerHeight -
-            20;
-
-        window.scrollTo({
-            top: galleryPosition,
-            behavior: "smooth"
+        fashionGallery.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
         });
 
     });
