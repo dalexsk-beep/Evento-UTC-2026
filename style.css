@@ -1389,3 +1389,140 @@ body.modal-open {
     }
 
 }
+/* =====================================
+   BOTONES VER DISEÑOS - FASHION TRENDS
+===================================== */
+
+.fashion-section .team-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.fashion-section .team-card-button {
+    flex: 1;
+}
+
+.team-designs-button {
+    display: block;
+    width: calc(100% - 36px);
+    margin: 0 18px 18px;
+    padding: 12px 18px;
+    border: 1px solid var(--fashion-pink-mid);
+    border-radius: 7px;
+    background: var(--fashion-pale);
+    color: var(--fashion-dark);
+    text-align: center;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: background 0.3s, color 0.3s, transform 0.3s;
+}
+
+.team-designs-button:hover {
+    background: var(--fashion-pink-strong);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+.team-designs-button:focus-visible {
+    outline: 3px solid var(--fashion-pink-strong);
+    outline-offset: 3px;
+}
+
+/* =====================================
+   VIDEO FASHION
+===================================== */
+
+.fashion-video {
+    margin-top: 85px;
+}
+
+/* =====================================
+   MOSAICO GENERAL DE BOCETOS
+===================================== */
+
+.fashion-sketches {
+    margin-top: 95px;
+    padding: 55px 35px;
+    background: var(--fashion-pale);
+    border-radius: 16px;
+    scroll-margin-top: 105px;
+}
+
+.fashion-sketches .section-heading {
+    max-width: 750px;
+    margin: 0 auto 40px;
+}
+
+.fashion-sketches .section-heading h2 {
+    color: var(--fashion-dark);
+}
+
+.fashion-sketches .section-heading p {
+    line-height: 1.8;
+}
+
+.fashion-sketches-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.fashion-sketch {
+    min-width: 0;
+    height: 320px;
+    padding: 10px;
+    overflow: hidden;
+    background: var(--white);
+    border: 1px solid #efd2dd;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(107, 53, 74, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.fashion-sketch:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(107, 53, 74, 0.15);
+}
+
+.fashion-sketch img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 7px;
+}
+
+/* =====================================
+   RESPONSIVE - MOSAICO FASHION
+===================================== */
+
+@media (max-width: 1120px) {
+    .fashion-sketches-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .fashion-sketches {
+        margin-top: 65px;
+        padding: 35px 15px;
+    }
+
+    .fashion-sketches-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .fashion-sketch {
+        height: 300px;
+    }
+
+    .fashion-video {
+        margin-top: 65px;
+    }
+
+    .team-designs-button {
+        margin-bottom: 16px;
+    }
+}
