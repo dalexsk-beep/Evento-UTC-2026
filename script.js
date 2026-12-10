@@ -265,6 +265,7 @@ const closeTeamModalButton = document.getElementById("closeTeamModal");
 const teamCards = document.querySelectorAll(".team-card-button");
 
 let lastFocusedTeamCard = null;
+let lastScrollPosition = 0;
 
 
 // =====================================
@@ -283,8 +284,9 @@ function openTeamModal(card) {
         return;
     }
 
-    // Guardar la tarjeta seleccionada
+    // Guardar tarjeta seleccionada y posición de desplazamiento
     lastFocusedTeamCard = card;
+    lastScrollPosition = window.scrollY;
 
     // Obtener información del equipo
     const teamName = card.dataset.team || "Equipo";
@@ -348,9 +350,9 @@ function openTeamModal(card) {
     // Bloquear desplazamiento del fondo
     document.body.classList.add("modal-open");
 
-    // Enfocar botón de cerrar
+    // Enfocar botón de cerrar sin mover la página
     if (closeTeamModalButton) {
-        closeTeamModalButton.focus();
+        closeTeamModalButton.focus({ preventScroll: true });
     }
 
 }
@@ -367,12 +369,18 @@ function closeTeamModal() {
     teamModal.classList.remove("open");
     teamModal.setAttribute("aria-hidden", "true");
 
-    // Restaurar desplazamiento
+    // Restaurar desplazamiento del fondo
     document.body.classList.remove("modal-open");
+
+    // Regresar a la posición donde se abrió el modal
+    window.scrollTo({
+        top: lastScrollPosition,
+        behavior: "instant"
+    });
 
     // Regresar el foco a la tarjeta seleccionada
     if (lastFocusedTeamCard) {
-        lastFocusedTeamCard.focus();
+        lastFocusedTeamCard.focus({ preventScroll: true });
     }
 
 }
