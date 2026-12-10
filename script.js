@@ -1,3 +1,4 @@
+
 // =====================================
 // NAVEGACIÓN ENTRE SECCIONES
 // =====================================
@@ -12,7 +13,7 @@ function showSection(sectionId) {
 
     const target = document.getElementById(sectionId);
 
-    if (!target) return;
+    if (!target || !target.classList.contains("page-section")) return;
 
     // Ocultar todas las secciones
     pageSections.forEach(section => {
@@ -240,8 +241,9 @@ if (slides.length && dots.length && slides.length === dots.length) {
 // =====================================
 
 const initialSection = window.location.hash.replace("#", "");
+const initialTarget = document.getElementById(initialSection);
 
-if (initialSection && document.getElementById(initialSection)) {
+if (initialTarget && initialTarget.classList.contains("page-section")) {
 
     showSection(initialSection);
 
@@ -455,8 +457,10 @@ document.addEventListener("keydown", event => {
 window.addEventListener("hashchange", () => {
 
     const sectionId = window.location.hash.replace("#", "");
+    const target = document.getElementById(sectionId);
 
-    if (sectionId && document.getElementById(sectionId)) {
+    // Solo cambiar de sección cuando el destino sea una sección principal
+    if (target && target.classList.contains("page-section")) {
 
         showSection(sectionId);
 
