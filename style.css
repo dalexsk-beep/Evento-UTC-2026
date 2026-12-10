@@ -1272,8 +1272,10 @@ body.modal-open {
     align-self: center;
 }
 
-.team-modal-label {
-    display: block;
+/* CORRECCIÓN: ESTILO DEL LABEL DEL MODAL */
+
+.team-modal-info .section-label {
+    display: inline-block;
     margin-bottom: 10px;
     color: var(--fashion-pink-strong);
     font-size: 11px;
@@ -1389,6 +1391,7 @@ body.modal-open {
     }
 
 }
+
 /* =====================================
    BOTONES VER DISEÑOS - FASHION TRENDS
 ===================================== */
@@ -1498,12 +1501,15 @@ body.modal-open {
 ===================================== */
 
 @media (max-width: 1120px) {
+
     .fashion-sketches-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
 }
 
 @media (max-width: 760px) {
+
     .fashion-sketches {
         margin-top: 65px;
         padding: 35px 15px;
@@ -1525,4 +1531,5 @@ body.modal-open {
     .team-designs-button {
         margin-bottom: 16px;
     }
+
 }
